@@ -1,0 +1,277 @@
+/* MANGAix Core Neural Styles - Tier 1 Neural Supremacy */
+
+:root {
+    --mangaix-red: #e50914;
+    --mangaix-black: #000;
+    --mangaix-zinc-900: #141414;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--mangaix-black);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+.font-netflix {
+    font-family: 'Bebas Neue', cursive;
+}
+
+.glass-effect {
+    background: rgba(20, 20, 20, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.manga-grid-bg {
+    background-image: radial-gradient(circle, #222 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--mangaix-red);
+    border-radius: 4px;
+}
+
+.animate-spin-slow {
+    animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.selection\:bg-red-500 ::selection {
+    background-color: var(--mangaix-red);
+    color: white;
+}
+
+/* Tier 1 Neural Supremacy - Advanced Atmos */
+.crt-effect {
+    position: relative;
+    overflow: hidden;
+    filter: contrast(1.1) brightness(1.05);
+}
+
+.crt-effect::before {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.15) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.08), rgba(0, 255, 0, 0.03), rgba(0, 0, 255, 0.08));
+    z-index: 1000;
+    background-size: 100% 3px, 3px 100%;
+    pointer-events: none;
+    animation: flicker 0.1s infinite;
+}
+
+.crt-effect::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: rgba(18, 16, 16, 0.1);
+    opacity: 0;
+    z-index: 1000;
+    pointer-events: none;
+    animation: crt-scan 8s linear infinite;
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.5);
+}
+
+.crt-tube {
+    position: relative;
+    z-index: 1;
+}
+
+.crt-tube::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: radial-gradient(circle at center, transparent 60%, rgba(0, 0, 0, 0.4) 100%);
+    pointer-events: none;
+    z-index: 1001;
+}
+
+.chromatic-text {
+    text-shadow: 2px 0 0 rgba(255, 0, 0, 0.5), -2px 0 0 rgba(0, 255, 255, 0.5);
+    animation: chromatic-flicker 2s infinite;
+}
+
+@keyframes chromatic-flicker {
+    0% {
+        text-shadow: 2px 0 0 rgba(255, 0, 0, 0.5), -2px 0 0 rgba(0, 255, 255, 0.5);
+    }
+
+    5% {
+        text-shadow: -1px 0 0 rgba(255, 0, 0, 0.5), 1px 0 0 rgba(0, 255, 255, 0.5);
+    }
+
+    10% {
+        text-shadow: 2px 0 0 rgba(255, 0, 0, 0.5), -2px 0 0 rgba(0, 255, 255, 0.5);
+    }
+
+    100% {
+        text-shadow: 2px 0 0 rgba(255, 0, 0, 0.5), -2px 0 0 rgba(0, 255, 255, 0.5);
+    }
+}
+
+@keyframes flicker {
+    0% {
+        opacity: 0.98;
+    }
+
+    10% {
+        opacity: 0.94;
+    }
+
+    20% {
+        opacity: 0.99;
+    }
+
+    30% {
+        opacity: 0.93;
+    }
+
+    45% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.98;
+    }
+}
+
+@keyframes crt-scan {
+    0% {
+        transform: translateY(-100%);
+    }
+
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+/* Haptic Pulse FX */
+.neural-pulse {
+    animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-ring {
+    0% {
+        box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 20px rgba(229, 9, 20, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(229, 9, 20, 0);
+    }
+}
+
+/* Divine Manifestation - Final Polish FX */
+.divine-border {
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.divine-border::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(45deg, transparent, var(--mood-glow, #e50914), transparent);
+    background-size: 200% 200%;
+    animation: divine-flow 4s linear infinite;
+    z-index: -1;
+    border-radius: inherit;
+    opacity: 0.3;
+}
+
+@keyframes divine-flow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+.neural-glow {
+    box-shadow: 0 0 30px var(--mood-glow, rgba(229, 9, 20, 0.2));
+}
+
+.view-transition {
+    animation: view-enter 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes view-enter {
+    from {
+        opacity: 0;
+        transform: scale(0.98) translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.xp-progress-divine {
+    position: relative;
+    overflow: hidden;
+}
+
+.xp-progress-divine::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: xp-shine 2s infinite;
+}
+
+@keyframes xp-shine {
+    to {
+        left: 200%;
+    }
+}

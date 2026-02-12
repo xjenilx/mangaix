@@ -1,0 +1,10 @@
+
+{
+  "name": "MANGAix",
+  "description": "The Top 1% AI Cinematic Manga Forge. Character consistency, VEO animation, and multi-speaker neural voice integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
